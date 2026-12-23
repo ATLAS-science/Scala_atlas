@@ -1,0 +1,12 @@
+# One row per edition of Scala. Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	2013	4	ecoop	July 2, 2013	Montpellier, France	https://dblp.org/db/conf/ecoop/
+2	2014	5	ecoop	July 28-29, 2014	Uppsala, Sweden	https://dblp.org/db/conf/ecoop/
+3	2015	6	pldi	June 15-17, 2015	Portland, OR, USA	https://dblp.org/db/conf/pldi/
+4	2016	7	splash	October 30-November 4, 2016	Amsterdam, Netherlands	https://dblp.org/db/conf/scala/
+5	2017	8	splash	October 22-23, 2017	Vancouver, Canada	https://dblp.org/db/conf/scala/
+6	2018	9	icfp	September 28, 2018	St. Louis, MO, USA	https://dblp.org/db/conf/scala/
+7	2019	10	ecoop	July 17, 2019	London, UK	https://dblp.org/db/conf/scala/
+8	2020	0	splash	November 2020	online	https://dblp.org/db/conf/scala/
+9	2021	12	splash	October 17, 2021	Chicago, IL, USA	https://dblp.org/db/conf/scala/
+10	2022	13	ecoop	June 6, 2022	Berlin, Germany	https://dblp.org/db/conf/scala/

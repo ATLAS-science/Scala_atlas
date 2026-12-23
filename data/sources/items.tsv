@@ -1,0 +1,109 @@
+# One row per programme item of Scala. Read by tools/import_items.py.
+year	kind	title	people	source
+2013	session	Papers		https://dblp.org/db/conf/ecoop/
+2013	paper	An overview of the Leon verification system: verification by translation to recursive functions	Régis Blanc#37/8883;Viktor Kuncak#k/ViktorKuncak;Etienne Kneuss#12/8730;Philippe Suter#21/7729	https://dblp.org/db/conf/ecoop/
+2013	paper	CafeSat: a modern SAT solver for Scala	Régis Blanc#37/8883	https://dblp.org/db/conf/ecoop/
+2013	paper	Scala macros: let our powers combine!: on how rich syntax and static types work with metaprogramming	Eugene Burmako#136/0947	https://dblp.org/db/conf/ecoop/
+2013	paper	A new concurrency model for Scala based on a declarative dataflow core	Sébastien Doeraene#163/0078;Peter Van Roy#r/PVRoy	https://dblp.org/db/conf/ecoop/
+2013	paper	Open GADTs and declaration-site variance: a problem statement	Paolo G. Giarrusso#66/9550	https://dblp.org/db/conf/ecoop/
+2013	paper	Towards a tight integration of a functional web client language into Scala	Christoph Höger#03/11055;Martin Zuber#153/1269	https://dblp.org/db/conf/ecoop/
+2013	paper	Parsing graphs: applying parser combinators to graph traversals	Daniel Kröni#181/4300;Raphael Schweizer#181/4292	https://dblp.org/db/conf/ecoop/
+2013	paper	Scalad: an interactive type-level debugger	Hubert Plociniczak#77/8178	https://dblp.org/db/conf/ecoop/
+2013	paper	An experimental study of the influence of dynamic compiler optimizations on Scala performance	Lukas Stadler#36/8026;Gilles Duboscq#120/5119;Hanspeter Mössenböck#m/HMossenbock;Thomas Würthinger#63/5642;Doug Simon#91/3717	https://dblp.org/db/conf/ecoop/
+2013	paper	Bridging islands of specialized code using macros and reified types	Nicolas Stucki#167/5876;Vlad Ureche#93/9447	https://dblp.org/db/conf/ecoop/
+2013	paper	What are the Odds?: probabilistic programming in Scala	Sandro Stucki#147/8375;Nada Amin#88/11209;Manohar Jonnalagedda#54/8643;Tiark Rompf#19/7373	https://dblp.org/db/conf/ecoop/
+2013	paper	Dataflow constructs for a language extension based on the algebra of communicating processes	André van Delft#37/3560	https://dblp.org/db/conf/ecoop/
+2014	session	Organizers		https://dblp.org/db/conf/ecoop/
+2014	talk	Organizing committee	Philipp Haller [organizer]#94/5786;Heather Miller [organizer]#41/10127	https://dblp.org/db/conf/ecoop/
+2014	session	Papers		https://dblp.org/db/conf/ecoop/
+2014	paper	ScalaDyno: making name resolution and type checking fault-tolerant	Cédric Bastin#162/1903;Vlad Ureche#93/9447;Martin Odersky#o/MartinOdersky	https://dblp.org/db/conf/ecoop/
+2014	paper	Accelerating parser combinators with macros	Eric Béguet#162/1907;Manohar Jonnalagedda#54/8643	https://dblp.org/db/conf/ecoop/
+2014	paper	MorphScala: safe class morphing with macros	Aggelos Biboudis#136/1016;Eugene Burmako#136/0947	https://dblp.org/db/conf/ecoop/
+2014	paper	Typecasting actors: from Akka to TAkka	Jiansen He#162/1893;Philip Wadler#w/PhilipWadler;Philip W. Trinder#87/4953	https://dblp.org/db/conf/ecoop/
+2014	paper	Type-directed language extension for effectful computations	Evgenii Kotelnikov#39/11063	https://dblp.org/db/conf/ecoop/
+2014	paper	SciFe: Scala framework for efficient enumeration of data structures with invariants	Ivan Kuraj#129/1282;Viktor Kuncak#k/ViktorKuncak	https://dblp.org/db/conf/ecoop/
+2014	paper	Containers and aggregates, mutators and isolates for reactive programming	Aleksandar Prokopec#85/9990;Philipp Haller#94/5786;Martin Odersky#o/MartinOdersky	https://dblp.org/db/conf/ecoop/
+2014	paper	Real-time collaborative Scala development with Clide	Martin Ring#132/0960;Christoph Lüth#l/CLuth	https://dblp.org/db/conf/ecoop/
+2014	paper	Towards virtual traits in Scala	Manuel Weiel#162/1916;Ingo Maier#80/7373;Sebastian Erdweg#69/9170;Michael Eichberg#66/3818;Mira Mezini#m/MiraMezini	https://dblp.org/db/conf/ecoop/
+2015	session	Organizers		https://dblp.org/db/conf/pldi/
+2015	talk	Organizing committee	Philipp Haller [organizer]#94/5786;Heather Miller [organizer]#41/10127	https://dblp.org/db/conf/pldi/
+2015	session	Papers		https://dblp.org/db/conf/pldi/
+2015	paper	SnapQueue: lock-free queue with constant time snapshots	Aleksandar Prokopec#85/9990	https://dblp.org/db/conf/pldi/
+2015	paper	Distributed programming in Scala with APGAS	Philippe Suter#21/7729;Olivier Tardieu#93/5732;Josh Milthorpe#96/1221	https://dblp.org/db/conf/pldi/
+2015	paper	Counter-example complete verification for higher-order functions	Nicolas Voirol#164/1429;Etienne Kneuss#12/8730;Viktor Kuncak#k/ViktorKuncak	https://dblp.org/db/conf/pldi/
+2015	paper	Referential integrity with Scala types	Patrick Prémont#164/1428	https://dblp.org/db/conf/pldi/
+2015	paper	Sound reasoning about integral data types with a reusable SMT solver interface	Régis Blanc#37/8883;Viktor Kuncak#k/ViktorKuncak	https://dblp.org/db/conf/pldi/
+2015	paper	Fold-based fusion as a library: a generative programming pearl	Manohar Jonnalagedda#54/8643;Sandro Stucki#147/8375	https://dblp.org/db/conf/pldi/
+2015	paper	ESPeciaL: an embedded systems programming language	Christopher Métrailler#164/1427;Pierre-André Mudry#56/3131	https://dblp.org/db/conf/pldi/
+2016	session	Organizers		https://dblp.org/db/conf/scala/
+2016	talk	Organizing committee	Aggelos Biboudis [organizer]#136/1016;Manohar Jonnalagedda [organizer]#54/8643;Sandro Stucki [organizer]#147/8375;Vlad Ureche [organizer]#93/9447	https://dblp.org/db/conf/scala/
+2016	session	Papers		https://dblp.org/db/conf/scala/
+2016	paper	A Scala library for testing student assignments on concurrent programming	Mikaël Mayer#33/8166;Ravichandhran Madhavan#91/10109	https://dblp.org/db/conf/scala/
+2016	paper	Reactive Async: expressive deterministic concurrency	Philipp Haller#94/5786;Simon Geries#198/4616;Michael Eichberg#66/3818;Guido Salvaneschi#14/7915	https://dblp.org/db/conf/scala/
+2016	paper	RandIR: differential testing for embedded compilers	Georg Ofenbeck#16/7184;Tiark Rompf#19/7373;Markus Püschel#37/6355	https://dblp.org/db/conf/scala/
+2016	paper	SMT-based checking of predicate-qualified types for Scala	Georg Stefan Schmid#198/4641;Viktor Kuncak#k/ViktorKuncak	https://dblp.org/db/conf/scala/
+2016	paper	Reflections on LMS: exploring front-end alternatives	Tiark Rompf#19/7373	https://dblp.org/db/conf/scala/
+2016	paper	Implementing higher-kinded types in Dotty	Martin Odersky#o/MartinOdersky;Guillaume Martres#177/9083;Dmitry Petrashko#161/8035	https://dblp.org/db/conf/scala/
+2016	paper	A generic algorithm for checking exhaustivity of pattern matching (short paper)	Fengyun Liu#198/4633	https://dblp.org/db/conf/scala/
+2016	paper	A scalable infrastructure for teaching concepts of programming languages in Scala with WebLab: an experience report	Tim van der Lippe#198/4654;Thomas Smith#62/4842;Daniël A. A. Pelsmaeker#244/4645;Eelco Visser#00/5705	https://dblp.org/db/conf/scala/
+2016	paper	SecureScala: Scala embedding of secure computations	Markus Hauck#198/4663;Savvas Savvides#150/5868;Patrick Eugster#14/4443;Mira Mezini#m/MiraMezini;Guido Salvaneschi#14/7915	https://dblp.org/db/conf/scala/
+2016	paper	Semantics-driven interoperability between Scala.js and JavaScript	Sébastien Doeraene#163/0078;Tobias Schlatter#39/4043;Nicolas Stucki#167/5876	https://dblp.org/db/conf/scala/
+2016	paper	Scaps: type-directed API search for Scala	Lukas Wegmann#165/5456;Farhad Mehta#36/5103;Peter Sommerlad#99/2276;Mirko Stocker#46/1088	https://dblp.org/db/conf/scala/
+2016	paper	Building a modular static analysis framework in Scala (tool paper)	Quentin Stiévenart#164/5999;Jens Nicolay#82/10404;Wolfgang De Meuter#18/2971;Coen De Roover#73/5666	https://dblp.org/db/conf/scala/
+2016	paper	The sbt-rats parser generator plugin for Scala (tool paper)	Anthony M. Sloane#s/AnthonyMSloane;Franck Cassez#99/622;Scott Buckley#150/3885	https://dblp.org/db/conf/scala/
+2017	session	Organizers		https://dblp.org/db/conf/scala/
+2017	talk	Organizing committee	Heather Miller [organizer]#41/10127;Philipp Haller [organizer]#94/5786;Ondrej Lhoták [organizer]#05/469	https://dblp.org/db/conf/scala/
+2017	session	Papers		https://dblp.org/db/conf/scala/
+2017	paper	Spark and Scala (keynote)	Reynold Xin#47/7258	https://dblp.org/db/conf/scala/
+2017	paper	Towards algorithmic typing for DOT (short paper)	Abel Nieto#205/2896	https://dblp.org/db/conf/scala/
+2017	paper	The limitations of type classes as subtyped implicits (short paper)	Adelbert Chang#137/6669	https://dblp.org/db/conf/scala/
+2017	paper	Rust-like borrowing with 2nd-class values (short paper)	Leo Osvald#116/5029;Tiark Rompf#19/7373	https://dblp.org/db/conf/scala/
+2017	paper	A Scala framework for supercompilation	Nathaniel Nystrom#54/2322	https://dblp.org/db/conf/scala/
+2017	paper	Making collection operations optimal with aggressive JIT compilation	Aleksandar Prokopec#85/9990;David Leopoldseder#169/6870;Gilles Duboscq#120/5119;Thomas Würthinger#63/5642	https://dblp.org/db/conf/scala/
+2017	paper	Interactive development using the Dotty compiler (tool paper)	Guillaume Martres#177/9083	https://dblp.org/db/conf/scala/
+2017	paper	Typesafe abstractions for tensor operations (short paper)	Tongfei Chen#137/9630	https://dblp.org/db/conf/scala/
+2017	paper	ScalaSMT: satisfiability modulo theory in Scala (tool paper)	Franck Cassez#99/622;Anthony M. Sloane#s/AnthonyMSloane	https://dblp.org/db/conf/scala/
+2017	paper	Squid: type-safe, hygienic, and reusable quasiquotes	Lionel Parreaux#181/5785;Amir Shaikhha#143/6186;Christoph E. Koch#k/ChristophKoch	https://dblp.org/db/conf/scala/
+2017	paper	Effekt: extensible algebraic effects in Scala (short paper)	Jonathan Immanuel Brachthäuser#152/5816;Philipp Schuster#180/7132	https://dblp.org/db/conf/scala/
+2017	paper	Kompics Scala: narrowing the gap between algorithmic specification and executable code (short paper)	Lars Kroll#183/5118;Paris Carbone#90/7704;Seif Haridi#h/SeifHaridi	https://dblp.org/db/conf/scala/
+2018	session	Organizers		https://dblp.org/db/conf/scala/
+2018	talk	Organizing committee	Sebastian Erdweg [organizer]#69/9170;Bruno C. d. S. Oliveira [organizer]#20/7796	https://dblp.org/db/conf/scala/
+2018	session	Papers		https://dblp.org/db/conf/scala/
+2018	paper	Cross-platform language design in Scala.js (keynote)	Sébastien Doeraene#163/0078	https://dblp.org/db/conf/scala/
+2018	paper	A domain-specific language for microservices	Jacob Donham#68/6165	https://dblp.org/db/conf/scala/
+2018	paper	Parser combinators for context-free path querying	Ekaterina Verbitskaia#181/9706;Ilya Kirillov#231/5142;Ilya Nozkin#231/5132;Semyon V. Grigorev#181/9903	https://dblp.org/db/conf/scala/
+2018	paper	Garnishing parsec with parsley	Jamie Willis#231/5138;Nicolas Wu#23/7856	https://dblp.org/db/conf/scala/
+2018	paper	Path dependent types with path-equality	Jaemin Hong#215/6011;Jihyeok Park#144/4242;Sukyoung Ryu#03/2760	https://dblp.org/db/conf/scala/
+2018	paper	κDOT: scaling DOT with mutation and constructors	Ifaz Kabir#202/2276;Ondrej Lhoták#05/469	https://dblp.org/db/conf/scala/
+2018	paper	Initialization patterns in Dotty	Fengyun Liu#198/4633;Aggelos Biboudis#136/1016;Martin Odersky#o/MartinOdersky	https://dblp.org/db/conf/scala/
+2018	paper	Truly abstract interfaces for algebraic data types: the extractor typing problem	Nicolas Stucki#167/5876;Paolo G. Giarrusso#66/9550;Martin Odersky#o/MartinOdersky	https://dblp.org/db/conf/scala/
+2018	paper	Interflow: interprocedural flow-sensitive type inference and method duplication	Denys Shabalin#231/5144;Martin Odersky#o/MartinOdersky	https://dblp.org/db/conf/scala/
+2018	paper	Extending Scala with records: design, implementation, and evaluation	Olof Karlsson#231/5130;Philipp Haller#94/5786	https://dblp.org/db/conf/scala/
+2019	session	Organizers		https://dblp.org/db/conf/scala/
+2019	talk	Organizing committee	Jonathan Immanuel Brachthäuser [organizer]#152/5816;Sukyoung Ryu [organizer]#03/2760;Nathaniel Nystrom [organizer]#54/2322	https://dblp.org/db/conf/scala/
+2019	session	Papers		https://dblp.org/db/conf/scala/
+2019	paper	Dependent object types with implicit functions	Alex Jeffery#245/6360	https://dblp.org/db/conf/scala/
+2019	paper	Towards improved GADT reasoning in Scala	Lionel Parreaux#181/5785;Aleksander Boruch-Gruszecki#245/6346;Paolo G. Giarrusso#66/9550	https://dblp.org/db/conf/scala/
+2019	paper	Tests as maintainable assets via auto-generated spies: a case study involving the scala collections library's iterator trait	Konstantin Läufer#l/KLaufer;John O'Sullivan#50/1313;George K. Thiruvathukal#97/6279	https://dblp.org/db/conf/scala/
+2019	paper	SoCRATES: Scala radar for test smells	Jonas De Bleser#237/8652;Dario Di Nucci#165/8639;Coen De Roover#73/5666	https://dblp.org/db/conf/scala/
+2019	paper	Effpi: verified message-passing programs in Dotty	Alceste Scalas#16/7577;Nobuko Yoshida#29/3650;Elias Benussi#242/4500	https://dblp.org/db/conf/scala/
+2020	session	Organizers		https://dblp.org/db/conf/scala/
+2020	talk	Organizing committee	Guido Salvaneschi [organizer]#14/7915;Nada Amin [organizer]#88/11209	https://dblp.org/db/conf/scala/
+2020	session	Papers		https://dblp.org/db/conf/scala/
+2020	paper	Towards a sound approximating compiler for numerical kernels (keynote)	Eva Darulova#75/10322	https://dblp.org/db/conf/scala/
+2020	paper	ScalaPy: seamless Python interoperability for cross-platform Scala programs	Shadaj Laddad#280/8310;Koushik Sen#04/418	https://dblp.org/db/conf/scala/
+2020	paper	Semantics-preserving inlining for metaprogramming	Nicolas Stucki#167/5876;Aggelos Biboudis#136/1016;Sébastien Doeraene#163/0078;Martin Odersky#o/MartinOdersky	https://dblp.org/db/conf/scala/
+2020	paper	Kaizen: a scalable concolic fuzzing tool for Scala	Mohammadreza Ashouri#177/9316	https://dblp.org/db/conf/scala/
+2020	paper	ONNX-Scala: typeful, functional deep learning / Dotty meets an open AI standard (open-source talk)	Alexander Merritt#94/9727	https://dblp.org/db/conf/scala/
+2021	session	Organizers		https://dblp.org/db/conf/scala/
+2021	talk	Organizing committee	Julien Richard-Foy [organizer]#136/0929;Sébastien Doeraene [organizer]#163/0078	https://dblp.org/db/conf/scala/
+2021	session	Papers		https://dblp.org/db/conf/scala/
+2021	paper	Safer exceptions for Scala	Martin Odersky#o/MartinOdersky;Aleksander Boruch-Gruszecki#245/6346;Jonathan Immanuel Brachthäuser#152/5816;Edward Lee#99/4565-1;Ondrej Lhoták#05/469	https://dblp.org/db/conf/scala/
+2021	paper	Pathless Scala: a calculus for the rest of Scala	Guillaume Martres#177/9083	https://dblp.org/db/conf/scala/
+2021	paper	Implementing path-dependent GADT reasoning for Scala 3	Yichen Xu#177/6703-8;Aleksander Boruch-Gruszecki#245/6346;Lionel Parreaux#181/5785	https://dblp.org/db/conf/scala/
+2021	paper	Safe object initialization, abstractly	Fengyun Liu#198/4633;Ondrej Lhoták#05/469;Enze Xing#307/4870;Nguyen Cao Pham#307/4604	https://dblp.org/db/conf/scala/
+2022	session	Papers		https://dblp.org/db/conf/scala/
+2022	paper	Type-safe regular expressions	Olivier Blanvillain#145/7892	https://dblp.org/db/conf/scala/
+2022	paper	Design patterns for parser combinators in scala	Jamie Willis#231/5138;Nicolas Wu#23/7856	https://dblp.org/db/conf/scala/
+2022	paper	Enhancing closures in scala 3 with spores3	Philipp Haller#94/5786	https://dblp.org/db/conf/scala/
+2022	paper	Explicit nulls with unsafe nulls	Yaoyu Zhao#221/0809;Ondrej Lhoták#05/469	https://dblp.org/db/conf/scala/

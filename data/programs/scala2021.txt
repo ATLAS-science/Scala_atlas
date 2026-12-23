@@ -1,0 +1,10 @@
+# Scala 2021 (12th Scala), held with SPLASH 2021
+# source: https://dblp.org/db/conf/scala/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Julien Richard-Foy {Julien Richard-Foy Dblpbdgxajcj} [organizer]; Sébastien Doeraene {Sébastien Doeraene Dblpbgdxaahi} [organizer]
+@session Papers | 
+Safer exceptions for Scala | Martin Odersky {Martin Odersky Dblpoxmartinodersky}; Aleksander Boruch-Gruszecki {Aleksander Boruch-Gruszecki Dblpcefxgdeg}; Jonathan Immanuel Brachthäuser {Jonathan Immanuel Brachthäuser Dblpbfcxfibg}; Edward Lee {Edward Lee Dblpjjxefgfyb}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}
+Pathless Scala: a calculus for the rest of Scala | Guillaume Martres {Guillaume Martres Dblpbhhxjaid}
+Implementing path-dependent GADT reasoning for Scala 3 | Yichen Xu {Yichen Xu Dblpbhhxghadyi}; Aleksander Boruch-Gruszecki {Aleksander Boruch-Gruszecki Dblpcefxgdeg}; Lionel Parreaux {Lionel Parreaux Dblpbibxfhif}
+Safe object initialization, abstractly | Fengyun Liu {Fengyun Liu Dblpbjixegdd}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}; Enze Xing {Enze Xing Dblpdahxeiha}; Nguyen Cao Pham {Nguyen Cao Pham Dblpdahxegae}
