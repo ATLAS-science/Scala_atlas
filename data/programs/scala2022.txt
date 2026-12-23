@@ -1,0 +1,8 @@
+# Scala 2022 (13th Scala), held with ECOOP 2022
+# source: https://dblp.org/db/conf/scala/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Type-safe regular expressions | Olivier Blanvillain {Olivier Blanvillain Dblpbefxhijc}
+Design patterns for parser combinators in scala | Jamie Willis {Jamie Willis Dblpcdbxfbdi}; Nicolas Wu {Nicolas Wu Dblpcdxhifg}
+Enhancing closures in scala 3 with spores3 | Philipp Haller {Philipp Haller Dblpjexfhig}
+Explicit nulls with unsafe nulls | Yaoyu Zhao {Yaoyu Zhao Dblpccbxaiaj}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}

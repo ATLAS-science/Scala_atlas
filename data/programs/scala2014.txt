@@ -1,0 +1,15 @@
+# Scala 2014 (5th Scala), held with ECOOP 2014
+# source: https://dblp.org/db/conf/ecoop/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Philipp Haller {Philipp Haller Dblpjexfhig} [organizer]; Heather Miller {Heather Miller Dblpebxbabch} [organizer]
+@session Papers | 
+ScalaDyno: making name resolution and type checking fault-tolerant | Cédric Bastin {Cédric Bastin Dblpbgcxbjad}; Vlad Ureche {Vlad Ureche Dblpjdxjeeh}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Accelerating parser combinators with macros | Eric Béguet {Eric Béguet Dblpbgcxbjah}; Manohar Jonnalagedda {Manohar Jonnalagedda Dblpfexiged}
+MorphScala: safe class morphing with macros | Aggelos Biboudis {Aggelos Biboudis Dblpbdgxbabg}; Eugene Burmako {Eugene Burmako Dblpbdgxajeh}
+Typecasting actors: from Akka to TAkka | Jiansen He {Jiansen He Dblpbgcxbijd}; Philip Wadler {Philip Wadler Dblpwxphilipwadler}; Philip W. Trinder {Philip W. Trinder Dblpihxejfd}
+Type-directed language extension for effectful computations | Evgenii Kotelnikov {Evgenii Kotelnikov Dblpdjxbbagd}
+SciFe: Scala framework for efficient enumeration of data structures with invariants | Ivan Kuraj {Ivan Kuraj Dblpbcjxbcic}; Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}
+Containers and aggregates, mutators and isolates for reactive programming | Aleksandar Prokopec {Aleksandar Prokopec Dblpifxjjja}; Philipp Haller {Philipp Haller Dblpjexfhig}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Real-time collaborative Scala development with Clide | Martin Ring {Martin Ring Dblpbdcxajga}; Christoph Lüth {Christoph Lüth Dblplxcluth}
+Towards virtual traits in Scala | Manuel Weiel {Manuel Weiel Dblpbgcxbjbg}; Ingo Maier {Ingo Maier Dblpiaxhdhd}; Sebastian Erdweg {Sebastian Erdweg Dblpgjxjbha}; Michael Eichberg {Michael Eichberg Dblpggxdibi}; Mira Mezini {Mira Mezini Dblpmxmiramezini}

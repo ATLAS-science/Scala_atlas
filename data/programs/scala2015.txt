@@ -1,0 +1,13 @@
+# Scala 2015 (6th Scala), held with PLDI 2015
+# source: https://dblp.org/db/conf/pldi/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Philipp Haller {Philipp Haller Dblpjexfhig} [organizer]; Heather Miller {Heather Miller Dblpebxbabch} [organizer]
+@session Papers | 
+SnapQueue: lock-free queue with constant time snapshots | Aleksandar Prokopec {Aleksandar Prokopec Dblpifxjjja}
+Distributed programming in Scala with APGAS | Philippe Suter {Philippe Suter Dblpcbxhhcj}; Olivier Tardieu {Olivier Tardieu Dblpjdxfhdc}; Josh Milthorpe {Josh Milthorpe Dblpjgxbccb}
+Counter-example complete verification for higher-order functions | Nicolas Voirol {Nicolas Voirol Dblpbgexbecj}; Etienne Kneuss {Etienne Kneuss Dblpbcxihda}; Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}
+Referential integrity with Scala types | Patrick Prémont {Patrick Prémont Dblpbgexbeci}
+Sound reasoning about integral data types with a reusable SMT solver interface | Régis Blanc {Régis Blanc Dblpdhxiiid}; Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}
+Fold-based fusion as a library: a generative programming pearl | Manohar Jonnalagedda {Manohar Jonnalagedda Dblpfexiged}; Sandro Stucki {Sandro Stucki Dblpbehxidhf}
+ESPeciaL: an embedded systems programming language | Christopher Métrailler {Christopher Métrailler Dblpbgexbech}; Pierre-André Mudry {Pierre-André Mudry Dblpfgxdbdb}

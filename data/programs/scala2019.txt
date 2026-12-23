@@ -1,0 +1,11 @@
+# Scala 2019 (10th Scala), held with ECOOP 2019
+# source: https://dblp.org/db/conf/scala/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jonathan Immanuel Brachthäuser {Jonathan Immanuel Brachthäuser Dblpbfcxfibg} [organizer]; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga} [organizer]; Nathaniel Nystrom {Nathaniel Nystrom Dblpfexcdcc} [organizer]
+@session Papers | 
+Dependent object types with implicit functions | Alex Jeffery {Alex Jeffery Dblpcefxgdga}
+Towards improved GADT reasoning in Scala | Lionel Parreaux {Lionel Parreaux Dblpbibxfhif}; Aleksander Boruch-Gruszecki {Aleksander Boruch-Gruszecki Dblpcefxgdeg}; Paolo G. Giarrusso {Paolo G. Giarrusso Dblpggxjffa}
+Tests as maintainable assets via auto-generated spies: a case study involving the scala collections library's iterator trait | Konstantin Läufer {Konstantin Läufer Dblplxklaufer}; John O'Sullivan {John O'Sullivan Dblpfaxbdbd}; George K. Thiruvathukal {George K. Thiruvathukal Dblpjhxgchj}
+SoCRATES: Scala radar for test smells | Jonas De Bleser {Jonas De Bleser Dblpcdhxigfc}; Dario Di Nucci {Dario Di Nucci Dblpbgfxigdj}; Coen De Roover {Coen De Roover Dblphdxfggg}
+Effpi: verified message-passing programs in Dotty | Alceste Scalas {Alceste Scalas Dblpbgxhfhh}; Nobuko Yoshida {Nobuko Yoshida Dblpcjxdgfa}; Elias Benussi {Elias Benussi Dblpcecxefaa}

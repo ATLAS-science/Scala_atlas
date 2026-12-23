@@ -1,0 +1,16 @@
+# Scala 2018 (9th Scala), held with ICFP 2018
+# source: https://dblp.org/db/conf/scala/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Sebastian Erdweg {Sebastian Erdweg Dblpgjxjbha} [organizer]; Bruno C. d. S. Oliveira {Bruno C. d. S. Oliveira Dblpcaxhhjg} [organizer]
+@session Papers | 
+Cross-platform language design in Scala.js (keynote) | Sébastien Doeraene {Sébastien Doeraene Dblpbgdxaahi}
+A domain-specific language for microservices | Jacob Donham {Jacob Donham Dblpgixgbgf}
+Parser combinators for context-free path querying | Ekaterina Verbitskaia {Ekaterina Verbitskaia Dblpbibxjhag}; Ilya Kirillov {Ilya Kirillov Dblpcdbxfbec}; Ilya Nozkin {Ilya Nozkin Dblpcdbxfbdc}; Semyon V. Grigorev {Semyon V. Grigorev Dblpbibxjjad}
+Garnishing parsec with parsley | Jamie Willis {Jamie Willis Dblpcdbxfbdi}; Nicolas Wu {Nicolas Wu Dblpcdxhifg}
+Path dependent types with path-equality | Jaemin Hong {Jaemin Hong Dblpcbfxgabb}; Jihyeok Park {Jihyeok Park Dblpbeexecec}; Sukyoung Ryu {Sukyoung Ryu Dblpadxchga}
+κDOT: scaling DOT with mutation and constructors | Ifaz Kabir {Ifaz Kabir Dblpcacxcchg}; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj}
+Initialization patterns in Dotty | Fengyun Liu {Fengyun Liu Dblpbjixegdd}; Aggelos Biboudis {Aggelos Biboudis Dblpbdgxbabg}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Truly abstract interfaces for algebraic data types: the extractor typing problem | Nicolas Stucki {Nicolas Stucki Dblpbghxfihg}; Paolo G. Giarrusso {Paolo G. Giarrusso Dblpggxjffa}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Interflow: interprocedural flow-sensitive type inference and method duplication | Denys Shabalin {Denys Shabalin Dblpcdbxfbee}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Extending Scala with records: design, implementation, and evaluation | Olof Karlsson {Olof Karlsson Dblpcdbxfbda}; Philipp Haller {Philipp Haller Dblpjexfhig}

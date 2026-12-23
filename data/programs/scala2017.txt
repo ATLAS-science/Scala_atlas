@@ -1,0 +1,18 @@
+# Scala 2017 (8th Scala), held with SPLASH 2017
+# source: https://dblp.org/db/conf/scala/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Heather Miller {Heather Miller Dblpebxbabch} [organizer]; Philipp Haller {Philipp Haller Dblpjexfhig} [organizer]; Ondrej Lhoták {Ondrej Lhoták Dblpafxegj} [organizer]
+@session Papers | 
+Spark and Scala (keynote) | Reynold Xin {Reynold Xin Dblpehxhcfi}
+Towards algorithmic typing for DOT (short paper) | Abel Nieto {Abel Nieto Dblpcafxcijg}
+The limitations of type classes as subtyped implicits (short paper) | Adelbert Chang {Adelbert Chang Dblpbdhxgggj}
+Rust-like borrowing with 2nd-class values (short paper) | Leo Osvald {Leo Osvald Dblpbbgxfacj}; Tiark Rompf {Tiark Rompf Dblpbjxhdhd}
+A Scala framework for supercompilation | Nathaniel Nystrom {Nathaniel Nystrom Dblpfexcdcc}
+Making collection operations optimal with aggressive JIT compilation | Aleksandar Prokopec {Aleksandar Prokopec Dblpifxjjja}; David Leopoldseder {David Leopoldseder Dblpbgjxgiha}; Gilles Duboscq {Gilles Duboscq Dblpbcaxfbbj}; Thomas Würthinger {Thomas Würthinger Dblpgdxfgec}
+Interactive development using the Dotty compiler (tool paper) | Guillaume Martres {Guillaume Martres Dblpbhhxjaid}
+Typesafe abstractions for tensor operations (short paper) | Tongfei Chen {Tongfei Chen Dblpbdhxjgda}
+ScalaSMT: satisfiability modulo theory in Scala (tool paper) | Franck Cassez {Franck Cassez Dblpjjxgcc}; Anthony M. Sloane {Anthony M. Sloane Dblpsxanthonymsloane}
+Squid: type-safe, hygienic, and reusable quasiquotes | Lionel Parreaux {Lionel Parreaux Dblpbibxfhif}; Amir Shaikhha {Amir Shaikhha Dblpbedxgbig}; Christoph E. Koch {Christoph E. Koch Dblpkxchristophkoch}
+Effekt: extensible algebraic effects in Scala (short paper) | Jonathan Immanuel Brachthäuser {Jonathan Immanuel Brachthäuser Dblpbfcxfibg}; Philipp Schuster {Philipp Schuster Dblpbiaxhbdc}
+Kompics Scala: narrowing the gap between algorithmic specification and executable code (short paper) | Lars Kroll {Lars Kroll Dblpbidxfbbi}; Paris Carbone {Paris Carbone Dblpjaxhhae}; Seif Haridi {Seif Haridi Dblphxseifharidi}

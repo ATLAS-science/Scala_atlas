@@ -1,0 +1,16 @@
+# Scala 2013 (4th Scala), held with ECOOP 2013
+# source: https://dblp.org/db/conf/ecoop/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+An overview of the Leon verification system: verification by translation to recursive functions | Régis Blanc {Régis Blanc Dblpdhxiiid}; Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}; Etienne Kneuss {Etienne Kneuss Dblpbcxihda}; Philippe Suter {Philippe Suter Dblpcbxhhcj}
+CafeSat: a modern SAT solver for Scala | Régis Blanc {Régis Blanc Dblpdhxiiid}
+Scala macros: let our powers combine!: on how rich syntax and static types work with metaprogramming | Eugene Burmako {Eugene Burmako Dblpbdgxajeh}
+A new concurrency model for Scala based on a declarative dataflow core | Sébastien Doeraene {Sébastien Doeraene Dblpbgdxaahi}; Peter Van Roy {Peter Van Roy Dblprxpvroy}
+Open GADTs and declaration-site variance: a problem statement | Paolo G. Giarrusso {Paolo G. Giarrusso Dblpggxjffa}
+Towards a tight integration of a functional web client language into Scala | Christoph Höger {Christoph Höger Dblpadxbbaff}; Martin Zuber {Martin Zuber Dblpbfdxbcgj}
+Parsing graphs: applying parser combinators to graph traversals | Daniel Kröni {Daniel Kröni Dblpbibxedaa}; Raphael Schweizer {Raphael Schweizer Dblpbibxecjc}
+Scalad: an interactive type-level debugger | Hubert Plociniczak {Hubert Plociniczak Dblphhxibhi}
+An experimental study of the influence of dynamic compiler optimizations on Scala performance | Lukas Stadler {Lukas Stadler Dblpdgxiacg}; Gilles Duboscq {Gilles Duboscq Dblpbcaxfbbj}; Hanspeter Mössenböck {Hanspeter Mössenböck Dblpmxhmossenbock}; Thomas Würthinger {Thomas Würthinger Dblpgdxfgec}; Doug Simon {Doug Simon Dblpjbxdhbh}
+Bridging islands of specialized code using macros and reified types | Nicolas Stucki {Nicolas Stucki Dblpbghxfihg}; Vlad Ureche {Vlad Ureche Dblpjdxjeeh}
+What are the Odds?: probabilistic programming in Scala | Sandro Stucki {Sandro Stucki Dblpbehxidhf}; Nada Amin {Nada Amin Dblpiixbbcaj}; Manohar Jonnalagedda {Manohar Jonnalagedda Dblpfexiged}; Tiark Rompf {Tiark Rompf Dblpbjxhdhd}
+Dataflow constructs for a language extension based on the algebra of communicating processes | André van Delft {André van Delft Dblpdhxdfga}

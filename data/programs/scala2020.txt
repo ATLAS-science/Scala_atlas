@@ -1,0 +1,11 @@
+# Scala 2020, held with SPLASH 2020
+# source: https://dblp.org/db/conf/scala/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf} [organizer]; Nada Amin {Nada Amin Dblpiixbbcaj} [organizer]
+@session Papers | 
+Towards a sound approximating compiler for numerical kernels (keynote) | Eva Darulova {Eva Darulova Dblphfxbadcc}
+ScalaPy: seamless Python interoperability for cross-platform Scala programs | Shadaj Laddad {Shadaj Laddad Dblpciaxidba}; Koushik Sen {Koushik Sen Dblpaexebi}
+Semantics-preserving inlining for metaprogramming | Nicolas Stucki {Nicolas Stucki Dblpbghxfihg}; Aggelos Biboudis {Aggelos Biboudis Dblpbdgxbabg}; Sébastien Doeraene {Sébastien Doeraene Dblpbgdxaahi}; Martin Odersky {Martin Odersky Dblpoxmartinodersky}
+Kaizen: a scalable concolic fuzzing tool for Scala | Mohammadreza Ashouri {Mohammadreza Ashouri Dblpbhhxjdbg}
+ONNX-Scala: typeful, functional deep learning / Dotty meets an open AI standard (open-source talk) | Alexander Merritt {Alexander Merritt Dblpjexjhch}

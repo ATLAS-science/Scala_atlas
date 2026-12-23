@@ -1,0 +1,19 @@
+# Scala 2016 (7th Scala), held with SPLASH 2016
+# source: https://dblp.org/db/conf/scala/ (read 2026-12-23)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Aggelos Biboudis {Aggelos Biboudis Dblpbdgxbabg} [organizer]; Manohar Jonnalagedda {Manohar Jonnalagedda Dblpfexiged} [organizer]; Sandro Stucki {Sandro Stucki Dblpbehxidhf} [organizer]; Vlad Ureche {Vlad Ureche Dblpjdxjeeh} [organizer]
+@session Papers | 
+A Scala library for testing student assignments on concurrent programming | Mikaël Mayer {Mikaël Mayer Dblpddxibgg}; Ravichandhran Madhavan {Ravichandhran Madhavan Dblpjbxbabaj}
+Reactive Async: expressive deterministic concurrency | Philipp Haller {Philipp Haller Dblpjexfhig}; Simon Geries {Simon Geries Dblpbjixegbg}; Michael Eichberg {Michael Eichberg Dblpggxdibi}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}
+RandIR: differential testing for embedded compilers | Georg Ofenbeck {Georg Ofenbeck Dblpbgxhbie}; Tiark Rompf {Tiark Rompf Dblpbjxhdhd}; Markus Püschel {Markus Püschel Dblpdhxgdff}
+SMT-based checking of predicate-qualified types for Scala | Georg Stefan Schmid {Georg Stefan Schmid Dblpbjixegeb}; Viktor Kuncak {Viktor Kuncak Dblpkxviktorkuncak}
+Reflections on LMS: exploring front-end alternatives | Tiark Rompf {Tiark Rompf Dblpbjxhdhd}
+Implementing higher-kinded types in Dotty | Martin Odersky {Martin Odersky Dblpoxmartinodersky}; Guillaume Martres {Guillaume Martres Dblpbhhxjaid}; Dmitry Petrashko {Dmitry Petrashko Dblpbgbxiadf}
+A generic algorithm for checking exhaustivity of pattern matching (short paper) | Fengyun Liu {Fengyun Liu Dblpbjixegdd}
+A scalable infrastructure for teaching concepts of programming languages in Scala with WebLab: an experience report | Tim van der Lippe {Tim van der Lippe Dblpbjixegfe}; Thomas Smith {Thomas Smith Dblpgcxeiec}; Daniël A. A. Pelsmaeker {Daniël A. A. Pelsmaeker Dblpceexegef}; Eelco Visser {Eelco Visser Dblpaaxfhaf}
+SecureScala: Scala embedding of secure computations | Markus Hauck {Markus Hauck Dblpbjixeggd}; Savvas Savvides {Savvas Savvides Dblpbfaxfigi}; Patrick Eugster {Patrick Eugster Dblpbexeeed}; Mira Mezini {Mira Mezini Dblpmxmiramezini}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}
+Semantics-driven interoperability between Scala.js and JavaScript | Sébastien Doeraene {Sébastien Doeraene Dblpbgdxaahi}; Tobias Schlatter {Tobias Schlatter Dblpdjxeaed}; Nicolas Stucki {Nicolas Stucki Dblpbghxfihg}
+Scaps: type-directed API search for Scala | Lukas Wegmann {Lukas Wegmann Dblpbgfxfefg}; Farhad Mehta {Farhad Mehta Dblpdgxfbad}; Peter Sommerlad {Peter Sommerlad Dblpjjxcchg}; Mirko Stocker {Mirko Stocker Dblpegxbaii}
+Building a modular static analysis framework in Scala (tool paper) | Quentin Stiévenart {Quentin Stiévenart Dblpbgexfjjj}; Jens Nicolay {Jens Nicolay Dblpicxbaeae}; Wolfgang De Meuter {Wolfgang De Meuter Dblpbixcjhb}; Coen De Roover {Coen De Roover Dblphdxfggg}
+The sbt-rats parser generator plugin for Scala (tool paper) | Anthony M. Sloane {Anthony M. Sloane Dblpsxanthonymsloane}; Franck Cassez {Franck Cassez Dblpjjxgcc}; Scott Buckley {Scott Buckley Dblpbfaxdiif}

@@ -1,0 +1,108 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Papers,,,,scala2013.txt
+1,2013,paper,An overview of the Leon verification system: verification by translation to recursive functions,Régis Blanc; Viktor Kuncak; Etienne Kneuss; Philippe Suter,Papers,,scala2013.txt
+1,2013,paper,CafeSat: a modern SAT solver for Scala,Régis Blanc,Papers,,scala2013.txt
+1,2013,paper,Scala macros: let our powers combine!: on how rich syntax and static types work with metaprogramming,Eugene Burmako,Papers,,scala2013.txt
+1,2013,paper,A new concurrency model for Scala based on a declarative dataflow core,Sébastien Doeraene; Peter Van Roy,Papers,,scala2013.txt
+1,2013,paper,Open GADTs and declaration-site variance: a problem statement,Paolo G. Giarrusso,Papers,,scala2013.txt
+1,2013,paper,Towards a tight integration of a functional web client language into Scala,Christoph Höger; Martin Zuber,Papers,,scala2013.txt
+1,2013,paper,Parsing graphs: applying parser combinators to graph traversals,Daniel Kröni; Raphael Schweizer,Papers,,scala2013.txt
+1,2013,paper,Scalad: an interactive type-level debugger,Hubert Plociniczak,Papers,,scala2013.txt
+1,2013,paper,An experimental study of the influence of dynamic compiler optimizations on Scala performance,Lukas Stadler; Gilles Duboscq; Hanspeter Mössenböck; Thomas Würthinger; Doug Simon,Papers,,scala2013.txt
+1,2013,paper,Bridging islands of specialized code using macros and reified types,Nicolas Stucki; Vlad Ureche,Papers,,scala2013.txt
+1,2013,paper,What are the Odds?: probabilistic programming in Scala,Sandro Stucki; Nada Amin; Manohar Jonnalagedda; Tiark Rompf,Papers,,scala2013.txt
+1,2013,paper,Dataflow constructs for a language extension based on the algebra of communicating processes,André van Delft,Papers,,scala2013.txt
+2,2014,session,Organizers,,,,scala2014.txt
+2,2014,talk,Organizing committee,Philipp Haller (organizer); Heather Miller (organizer),Organizers,,scala2014.txt
+2,2014,session,Papers,,,,scala2014.txt
+2,2014,paper,ScalaDyno: making name resolution and type checking fault-tolerant,Cédric Bastin; Vlad Ureche; Martin Odersky,Papers,,scala2014.txt
+2,2014,paper,Accelerating parser combinators with macros,Eric Béguet; Manohar Jonnalagedda,Papers,,scala2014.txt
+2,2014,paper,MorphScala: safe class morphing with macros,Aggelos Biboudis; Eugene Burmako,Papers,,scala2014.txt
+2,2014,paper,Typecasting actors: from Akka to TAkka,Jiansen He; Philip Wadler; Philip W. Trinder,Papers,,scala2014.txt
+2,2014,paper,Type-directed language extension for effectful computations,Evgenii Kotelnikov,Papers,,scala2014.txt
+2,2014,paper,SciFe: Scala framework for efficient enumeration of data structures with invariants,Ivan Kuraj; Viktor Kuncak,Papers,,scala2014.txt
+2,2014,paper,"Containers and aggregates, mutators and isolates for reactive programming",Aleksandar Prokopec; Philipp Haller; Martin Odersky,Papers,,scala2014.txt
+2,2014,paper,Real-time collaborative Scala development with Clide,Martin Ring; Christoph Lüth,Papers,,scala2014.txt
+2,2014,paper,Towards virtual traits in Scala,Manuel Weiel; Ingo Maier; Sebastian Erdweg; Michael Eichberg; Mira Mezini,Papers,,scala2014.txt
+3,2015,session,Organizers,,,,scala2015.txt
+3,2015,talk,Organizing committee,Philipp Haller (organizer); Heather Miller (organizer),Organizers,,scala2015.txt
+3,2015,session,Papers,,,,scala2015.txt
+3,2015,paper,SnapQueue: lock-free queue with constant time snapshots,Aleksandar Prokopec,Papers,,scala2015.txt
+3,2015,paper,Distributed programming in Scala with APGAS,Philippe Suter; Olivier Tardieu; Josh Milthorpe,Papers,,scala2015.txt
+3,2015,paper,Counter-example complete verification for higher-order functions,Nicolas Voirol; Etienne Kneuss; Viktor Kuncak,Papers,,scala2015.txt
+3,2015,paper,Referential integrity with Scala types,Patrick Prémont,Papers,,scala2015.txt
+3,2015,paper,Sound reasoning about integral data types with a reusable SMT solver interface,Régis Blanc; Viktor Kuncak,Papers,,scala2015.txt
+3,2015,paper,Fold-based fusion as a library: a generative programming pearl,Manohar Jonnalagedda; Sandro Stucki,Papers,,scala2015.txt
+3,2015,paper,ESPeciaL: an embedded systems programming language,Christopher Métrailler; Pierre-André Mudry,Papers,,scala2015.txt
+4,2016,session,Organizers,,,,scala2016.txt
+4,2016,talk,Organizing committee,Aggelos Biboudis (organizer); Manohar Jonnalagedda (organizer); Sandro Stucki (organizer); Vlad Ureche (organizer),Organizers,,scala2016.txt
+4,2016,session,Papers,,,,scala2016.txt
+4,2016,paper,A Scala library for testing student assignments on concurrent programming,Mikaël Mayer; Ravichandhran Madhavan,Papers,,scala2016.txt
+4,2016,paper,Reactive Async: expressive deterministic concurrency,Philipp Haller; Simon Geries; Michael Eichberg; Guido Salvaneschi,Papers,,scala2016.txt
+4,2016,paper,RandIR: differential testing for embedded compilers,Georg Ofenbeck; Tiark Rompf; Markus Püschel,Papers,,scala2016.txt
+4,2016,paper,SMT-based checking of predicate-qualified types for Scala,Georg Stefan Schmid; Viktor Kuncak,Papers,,scala2016.txt
+4,2016,paper,Reflections on LMS: exploring front-end alternatives,Tiark Rompf,Papers,,scala2016.txt
+4,2016,paper,Implementing higher-kinded types in Dotty,Martin Odersky; Guillaume Martres; Dmitry Petrashko,Papers,,scala2016.txt
+4,2016,paper,A generic algorithm for checking exhaustivity of pattern matching (short paper),Fengyun Liu,Papers,,scala2016.txt
+4,2016,paper,A scalable infrastructure for teaching concepts of programming languages in Scala with WebLab: an experience report,Tim van der Lippe; Thomas Smith; Daniël A. A. Pelsmaeker; Eelco Visser,Papers,,scala2016.txt
+4,2016,paper,SecureScala: Scala embedding of secure computations,Markus Hauck; Savvas Savvides; Patrick Eugster; Mira Mezini; Guido Salvaneschi,Papers,,scala2016.txt
+4,2016,paper,Semantics-driven interoperability between Scala.js and JavaScript,Sébastien Doeraene; Tobias Schlatter; Nicolas Stucki,Papers,,scala2016.txt
+4,2016,paper,Scaps: type-directed API search for Scala,Lukas Wegmann; Farhad Mehta; Peter Sommerlad; Mirko Stocker,Papers,,scala2016.txt
+4,2016,paper,Building a modular static analysis framework in Scala (tool paper),Quentin Stiévenart; Jens Nicolay; Wolfgang De Meuter; Coen De Roover,Papers,,scala2016.txt
+4,2016,paper,The sbt-rats parser generator plugin for Scala (tool paper),Anthony M. Sloane; Franck Cassez; Scott Buckley,Papers,,scala2016.txt
+5,2017,session,Organizers,,,,scala2017.txt
+5,2017,talk,Organizing committee,Heather Miller (organizer); Philipp Haller (organizer); Ondrej Lhoták (organizer),Organizers,,scala2017.txt
+5,2017,session,Papers,,,,scala2017.txt
+5,2017,paper,Spark and Scala (keynote),Reynold Xin,Papers,,scala2017.txt
+5,2017,paper,Towards algorithmic typing for DOT (short paper),Abel Nieto,Papers,,scala2017.txt
+5,2017,paper,The limitations of type classes as subtyped implicits (short paper),Adelbert Chang,Papers,,scala2017.txt
+5,2017,paper,Rust-like borrowing with 2nd-class values (short paper),Leo Osvald; Tiark Rompf,Papers,,scala2017.txt
+5,2017,paper,A Scala framework for supercompilation,Nathaniel Nystrom,Papers,,scala2017.txt
+5,2017,paper,Making collection operations optimal with aggressive JIT compilation,Aleksandar Prokopec; David Leopoldseder; Gilles Duboscq; Thomas Würthinger,Papers,,scala2017.txt
+5,2017,paper,Interactive development using the Dotty compiler (tool paper),Guillaume Martres,Papers,,scala2017.txt
+5,2017,paper,Typesafe abstractions for tensor operations (short paper),Tongfei Chen,Papers,,scala2017.txt
+5,2017,paper,ScalaSMT: satisfiability modulo theory in Scala (tool paper),Franck Cassez; Anthony M. Sloane,Papers,,scala2017.txt
+5,2017,paper,"Squid: type-safe, hygienic, and reusable quasiquotes",Lionel Parreaux; Amir Shaikhha; Christoph E. Koch,Papers,,scala2017.txt
+5,2017,paper,Effekt: extensible algebraic effects in Scala (short paper),Jonathan Immanuel Brachthäuser; Philipp Schuster,Papers,,scala2017.txt
+5,2017,paper,Kompics Scala: narrowing the gap between algorithmic specification and executable code (short paper),Lars Kroll; Paris Carbone; Seif Haridi,Papers,,scala2017.txt
+6,2018,session,Organizers,,,,scala2018.txt
+6,2018,talk,Organizing committee,Sebastian Erdweg (organizer); Bruno C. d. S. Oliveira (organizer),Organizers,,scala2018.txt
+6,2018,session,Papers,,,,scala2018.txt
+6,2018,paper,Cross-platform language design in Scala.js (keynote),Sébastien Doeraene,Papers,,scala2018.txt
+6,2018,paper,A domain-specific language for microservices,Jacob Donham,Papers,,scala2018.txt
+6,2018,paper,Parser combinators for context-free path querying,Ekaterina Verbitskaia; Ilya Kirillov; Ilya Nozkin; Semyon V. Grigorev,Papers,,scala2018.txt
+6,2018,paper,Garnishing parsec with parsley,Jamie Willis; Nicolas Wu,Papers,,scala2018.txt
+6,2018,paper,Path dependent types with path-equality,Jaemin Hong; Jihyeok Park; Sukyoung Ryu,Papers,,scala2018.txt
+6,2018,paper,κDOT: scaling DOT with mutation and constructors,Ifaz Kabir; Ondrej Lhoták,Papers,,scala2018.txt
+6,2018,paper,Initialization patterns in Dotty,Fengyun Liu; Aggelos Biboudis; Martin Odersky,Papers,,scala2018.txt
+6,2018,paper,Truly abstract interfaces for algebraic data types: the extractor typing problem,Nicolas Stucki; Paolo G. Giarrusso; Martin Odersky,Papers,,scala2018.txt
+6,2018,paper,Interflow: interprocedural flow-sensitive type inference and method duplication,Denys Shabalin; Martin Odersky,Papers,,scala2018.txt
+6,2018,paper,"Extending Scala with records: design, implementation, and evaluation",Olof Karlsson; Philipp Haller,Papers,,scala2018.txt
+7,2019,session,Organizers,,,,scala2019.txt
+7,2019,talk,Organizing committee,Jonathan Immanuel Brachthäuser (organizer); Sukyoung Ryu (organizer); Nathaniel Nystrom (organizer),Organizers,,scala2019.txt
+7,2019,session,Papers,,,,scala2019.txt
+7,2019,paper,Dependent object types with implicit functions,Alex Jeffery,Papers,,scala2019.txt
+7,2019,paper,Towards improved GADT reasoning in Scala,Lionel Parreaux; Aleksander Boruch-Gruszecki; Paolo G. Giarrusso,Papers,,scala2019.txt
+7,2019,paper,Tests as maintainable assets via auto-generated spies: a case study involving the scala collections library's iterator trait,Konstantin Läufer; John O'Sullivan; George K. Thiruvathukal,Papers,,scala2019.txt
+7,2019,paper,SoCRATES: Scala radar for test smells,Jonas De Bleser; Dario Di Nucci; Coen De Roover,Papers,,scala2019.txt
+7,2019,paper,Effpi: verified message-passing programs in Dotty,Alceste Scalas; Nobuko Yoshida; Elias Benussi,Papers,,scala2019.txt
+8,2020,session,Organizers,,,,scala2020.txt
+8,2020,talk,Organizing committee,Guido Salvaneschi (organizer); Nada Amin (organizer),Organizers,,scala2020.txt
+8,2020,session,Papers,,,,scala2020.txt
+8,2020,paper,Towards a sound approximating compiler for numerical kernels (keynote),Eva Darulova,Papers,,scala2020.txt
+8,2020,paper,ScalaPy: seamless Python interoperability for cross-platform Scala programs,Shadaj Laddad; Koushik Sen,Papers,,scala2020.txt
+8,2020,paper,Semantics-preserving inlining for metaprogramming,Nicolas Stucki; Aggelos Biboudis; Sébastien Doeraene; Martin Odersky,Papers,,scala2020.txt
+8,2020,paper,Kaizen: a scalable concolic fuzzing tool for Scala,Mohammadreza Ashouri,Papers,,scala2020.txt
+8,2020,paper,"ONNX-Scala: typeful, functional deep learning / Dotty meets an open AI standard (open-source talk)",Alexander Merritt,Papers,,scala2020.txt
+9,2021,session,Organizers,,,,scala2021.txt
+9,2021,talk,Organizing committee,Julien Richard-Foy (organizer); Sébastien Doeraene (organizer),Organizers,,scala2021.txt
+9,2021,session,Papers,,,,scala2021.txt
+9,2021,paper,Safer exceptions for Scala,Martin Odersky; Aleksander Boruch-Gruszecki; Jonathan Immanuel Brachthäuser; Edward Lee; Ondrej Lhoták,Papers,,scala2021.txt
+9,2021,paper,Pathless Scala: a calculus for the rest of Scala,Guillaume Martres,Papers,,scala2021.txt
+9,2021,paper,Implementing path-dependent GADT reasoning for Scala 3,Yichen Xu; Aleksander Boruch-Gruszecki; Lionel Parreaux,Papers,,scala2021.txt
+9,2021,paper,"Safe object initialization, abstractly",Fengyun Liu; Ondrej Lhoták; Enze Xing; Nguyen Cao Pham,Papers,,scala2021.txt
+10,2022,session,Papers,,,,scala2022.txt
+10,2022,paper,Type-safe regular expressions,Olivier Blanvillain,Papers,,scala2022.txt
+10,2022,paper,Design patterns for parser combinators in scala,Jamie Willis; Nicolas Wu,Papers,,scala2022.txt
+10,2022,paper,Enhancing closures in scala 3 with spores3,Philipp Haller,Papers,,scala2022.txt
+10,2022,paper,Explicit nulls with unsafe nulls,Yaoyu Zhao; Ondrej Lhoták,Papers,,scala2022.txt
